@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="16" fill="#050505"/>
+  <rect x="3" y="3" width="58" height="58" rx="13" fill="none" stroke="#FF2E22" stroke-width="2.5"/>
+  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-family="Anton, Impact, sans-serif" font-size="28" letter-spacing="1">ME</text>
+</svg>
